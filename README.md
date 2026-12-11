@@ -29,7 +29,7 @@ My role: I designed the full product experience and built the Angular frontend, 
 **Unified Sign-In (SSO) and account portal**
 One sign-in across Posta, CloudEdge and the WorldPosta portal, with different user types, roles and admin flows.
 My role: product and UX design. I designed and prototyped the sign-in journeys as interactive demos, with a design system for the SSO and tools screens.
-[Prototype](https://user-types-of-worldposta-unified-si.vercel.app) · [Posta Identity page](https://site.worldposta.com/posta-identity)
+[Prototype](https://user-types-of-worldposta-unified-si.vercel.app) · [Repo](https://github.com/mohamedatef90/user-types-of-worldposta-unified-sign-in) · [Posta Identity page](https://site.worldposta.com/posta-identity)
 
 **New WorldPosta website (New Era)**
 The new public website for WorldPosta's cloud, business email and managed IT products.
