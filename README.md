@@ -2,38 +2,40 @@
 
 # Mohamed Atef
 
-### AI Product Engineer · Product Designer
+### Product Design Lead
 
-I turn product ideas into working AI-powered experiences — combining product thinking, UX/UI, frontend engineering, automation, and agentic workflows.
+I design the user journey and the interface, and build digital products with AI-assisted engineering — taking an idea from the client to a delivered working product.
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-atef20/) · [Behance](https://www.behance.net/mohamedatef13) · Cairo, Egypt
+Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/mohamed-atef20/) · [Behance](https://www.behance.net/mohamedatef13)
 
 </div>
 
 ## What I do
 
-- Design product flows, interfaces, and design systems
-- Build production-minded prototypes and internal tools
-- Integrate AI into useful product workflows
-- Connect product strategy with hands-on technical execution
+- Design user journeys, interfaces and design systems
+- Build the product myself: I write and ship working code with AI coding tools and an engineer's mindset (Angular, React, Next.js, Supabase)
+- Lead and mentor junior designers on real projects
+- Build AI-powered products and work with AI agents, with human approval before anything goes out
 
 ## Featured work
 
-| Project | What it demonstrates | Stack | Links |
+| Project | What it shows | Stack | Links |
 |---|---|---|---|
-| **Linkat + BentoLinks** | Cross-platform AI knowledge vault that enriches, organizes, and syncs saved links across mobile and web | Flutter, React, TypeScript, Supabase, AI | [Mobile repo](https://github.com/mohamedatef90/linkat) · [Web repo](https://github.com/mohamedatef90/bentolinks-ai) · [Live web app](https://bentolinks-ai.vercel.app) |
-| **Feedback Hub** | Product feedback and product-ops workflow for collecting, organizing, and acting on user input | Next.js, TypeScript, Prisma | [Repository](https://github.com/mohamedatef90/feedback-hub) |
-| **Skru Score** | Polished score tracker for card and board games with a distinctive interaction and visual design | React, TypeScript, Vite | [Repository](https://github.com/mohamedatef90/skru-score) · [Live demo](https://skru-score.vercel.app) |
-| **Unified Sign-in User Types** | SaaS identity and authentication flow simulation focused on user journeys and product decisions | React, TypeScript | [Repository](https://github.com/mohamedatef90/user-types-of-worldposta-unified-sign-in) · [Live demo](https://user-types-of-worldposta-unified-si.vercel.app) |
-| **Product Design Roadmaps** | Bilingual learning experience combining product design, strategy, case studies, and structured roadmaps | HTML, CSS, UX/UI | [Repository](https://github.com/mohamedatef90/renad-eid-product-design-roadmaps) · [Live demo](https://renad-eid-product-design-roadmaps.vercel.app) |
-| **Exercise Library** | Structured dataset of 1,112 exercises with animated demonstrations and muscle-targeting data | JSON, data curation | [Repository](https://github.com/mohamedatef90/exercise-library) |
+| **Qlip** | AI knowledge vault: AI enrichment, hybrid semantic search, MCP server for agents; web and SwiftUI iOS on one Supabase backend | React, TypeScript, Supabase, pgvector, SwiftUI | [Repo](https://github.com/mohamedatef90/qlip) · [Live app](https://bentolinks-ai.vercel.app) |
+| **TifoHermes Fleet Field Notes** | Reference architecture for operating a multi-profile Hermes agent fleet, with human approval gates | Markdown, HTML | [Repo](https://github.com/mohamedatef90/tifohermes-field-notes) · [Architecture](https://mohamedatef90.github.io/tifohermes-field-notes/) |
+| **Daily Update** | Native macOS app that checks and installs updates for dev tools, apps and repos | Swift | [Repo](https://github.com/mohamedatef90/daily-update) |
+| **Feedback Hub** | Product feedback hub for collecting, organizing and acting on user input | Next.js, TypeScript, Prisma | [Repo](https://github.com/mohamedatef90/feedback-hub) |
+| **Skru Score** | Score tracker for card and board games, with a distinctive interaction and visual design | React, TypeScript, Vite | [Repo](https://github.com/mohamedatef90/skru-score) · [Live demo](https://skru-score.vercel.app) |
 
-## Core toolkit
+## Toolkit
 
-`TypeScript` · `JavaScript` · `React` · `Angular` · `Flutter` · `Dart` · `HTML/CSS` · `Tailwind CSS` · `Next.js` · `Supabase` · `SQL Server` · `.NET Core` · `Docker` · `n8n` · `Vercel`
+**Design:** `Product Design` · `UX` · `UI` · `Design Systems` · `Figma`
+**Engineering:** `TypeScript` · `Angular` · `React` · `Next.js` · `Supabase` · `Swift/SwiftUI` · `Vercel` · `AI coding tools (Claude, Codex, Cursor)`
 
-## Current focus
+## Education
 
-I’m exploring practical AI product engineering: agentic workflows, AI-assisted internal tools, knowledge systems, and design-to-code product delivery.
+Full Stack Web Development (Angular & ASP.NET), Route — Nov 2023 · Foundations of UX Design, Google — Nov 2024
 
-I’m open to AI Product Engineer, Product Designer, and hybrid product-building opportunities in Egypt and the Gulf.
+## Currently
+
+Product Design Lead at WorldPosta and Roaya. Writing about my projects, new tools in the field, and my opinion on them.
