@@ -17,6 +17,30 @@ Cairo, Egypt · [LinkedIn](https://www.linkedin.com/in/mohamed-atef20/) · [Beha
 - Lead and mentor junior designers on real projects
 - Build AI-powered products and work with AI agents, with human approval before anything goes out
 
+## Professional work at WorldPosta and Roaya
+
+I am Product Design Lead at WorldPosta and Roaya. Roaya, founded in 2012, has been WorldPosta's exclusive MENA partner since 2019 and serves 150+ clients. I own the design of the apps they ship, build hands-on in code with AI coding tools, and lead and mentor a team of three juniors from the client's idea to a delivered product.
+
+**CloudEdge: cloud management console**
+WorldPosta's cloud platform, where clients manage their VMs, drives, networks and virtual data center from one dashboard.
+My role: I designed the full product experience and built the Angular frontend, with a documented design system and dark mode.
+[Prototype](https://cloudedge-pied.vercel.app) · [Repo](https://github.com/mohamedatef90/cloudedge) · [Product page](https://site.worldposta.com/cloudedge)
+
+**Unified Sign-In (SSO) and account portal**
+One sign-in across Posta, CloudEdge and the WorldPosta portal, with different user types, roles and admin flows.
+My role: product and UX design. I designed and prototyped the sign-in journeys as interactive demos, with a design system for the SSO and tools screens.
+[Prototype](https://user-types-of-worldposta-unified-si.vercel.app) · [Posta Identity page](https://site.worldposta.com/posta-identity)
+
+**New WorldPosta website (New Era)**
+The new public website for WorldPosta's cloud, business email and managed IT products.
+My role: I led the product and design work and built hands-on, side by side with my juniors.
+[Build preview](https://worldposta-new-era.vercel.app) · [Repo](https://github.com/mohamedatef90/worldposta-new-era) · [New site](https://site.worldposta.com)
+
+**Posta suite**
+WorldPosta's business email platform and the apps around it, including Posta Admin, Posta Drive, Posta Identity and the mobile apps.
+My role: product and UX design of the email management experience and features used by WorldPosta and Roaya customers.
+[Posta](https://site.worldposta.com/posta) · [Posta Admin](https://site.worldposta.com/posta-portal) · [Posta Drive](https://site.worldposta.com/drive)
+
 ## Featured work
 
 | Project | What it shows | Stack | Links |
